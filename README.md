@@ -17,11 +17,11 @@
 ## **🌟 About Me**
 <div style="text-align: justify;">
 
-I’m a **Computer Science student** at **UNC Charlotte**, exploring the frontiers of **Artificial Intelligence** through advanced research.
+I’m a **Computer Science graduate** from **UNC Charlotte**, exploring the frontiers of **Artificial Intelligence** through advanced research.
 
-My research investigates how intelligent systems can **learn continually**, **reason adaptively**, and **generalize across domains** by integrating insights from **cognitive science**, **neuro-symbolic reasoning**, and **reinforcement learning**.
+My research at investigates how autonomous agents can **continually acquire, adapt, and compose skills** from experience to solve new tasks efficiently, without forgetting previously learned capabilities.
 
-I’m passionate about building **interpretable**, **trustworthy**, and **lifelong-learning AI** that bridges **theory and real-world autonomy**.
+I’m passionate about advancing **generalizable**, **lifelong-learning**, and **agentic AI systems** that bridge **reinforcement learning theory and real-world autonomy**.
 
 </div>
 
@@ -30,11 +30,23 @@ I’m passionate about building **interpretable**, **trustworthy**, and **lifelo
 ## **🔬 Research Interests**
 <div>
 
-**🧠 Neuro-Symbolic Cognitive Architectures**  
-**🧮 Lifelong, Continual, and Meta-Learning**  
-**🎯 Exploration–Exploitation in Reinforcement Learning**  
-**🤝 Human-in-the-Loop and Feedback-Driven AI Systems**  
-**🌍 Safe, Explainable, and Ethical Autonomous Agents**
+> **Core Question:** *How can autonomous RL agents continually acquire, adapt, and compose skills from experience to solve new tasks efficiently, without forgetting previously learned capabilities?*
+
+**🔄 Continual Learning**  
+*How can an autonomous agent reuse past experiences to acquire new capabilities and solve unfamiliar tasks?*  
+- Knowledge Transfer & Adaptive Knowledge  
+- Skill Composition & Compositional Intelligence  
+- Mitigating Negative Transfer  
+
+**🧠 Meta-Reinforcement Learning (Learn-to-Learn)**  
+*Can an agent learn how to acquire skills more effectively?*  
+- Learning from Experience & Adaptation of Learning  
+- Generalizable Knowledge & Cross-Task Generalization  
+
+**🤖 Agentic AI Systems**  
+*How can reinforcement learning be used to enhance multi-agent AI systems?*  
+- Multi-Agent Systems & Coordination  
+- Agentic Lifelong Learning  
 
 </div>
 
